@@ -1,3 +1,7 @@
+1.0.2 2026-12-15
+  - Cited versioned Figshare collection 10.6084/m9.figshare.c.3917698.v1 in SourceDatasets and ReferencesAndLinks.
+  - Corrected collection inventory count in README (77 total collection items: 75 EEG experiment articles across 13 participants plus 2 non-EEG auxiliary script/documentation items) and provided a complete 1-to-1 mapping of the 49 included recordings (12 participants, 46.96 h) alongside an explicit inventory and explanation of the 26 excluded experiment articles and 2 non-EEG items.
+
 1.0.1 2026-12-15
   - Addressed NEMAR Admin review feedback.
 
