@@ -3,7 +3,7 @@
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "License": "CC0",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "EthicsApprovals": [
         "All experiments were approved by the Ethics Committees of Toros University and Mersin University in the city of Mersin, Turkey."
     ],
@@ -21,8 +21,8 @@
     ],
     "SourceDatasets": [
         {
-            "DOI": "10.6084/m9.figshare.6818792.v1",
-            "URL": "https://springernature.figshare.com/articles/dataset/Experiment_CLA-SubjectJ-170504-3St-LRHand-Inter/6818792/1",
+            "URL": "https://doi.org/10.6084/m9.figshare.c.3917698.v1",
+            "DOI": "10.6084/m9.figshare.c.3917698.v1",
             "Version": "1"
         }
     ],

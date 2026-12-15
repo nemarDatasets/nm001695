@@ -2,7 +2,7 @@
 
 Converted from figshare collection https://figshare.com/collections/A_large_electroencephalographic_motor_imagery_dataset_for_electroencephalographic_brain_computer_interfaces/3917698/1 (version 1, accessed 2026-12-15).
 Source paper: doi:10.1038/sdata.2018.211 (Kaya, Binli, Ozbay, Yanar, Mishchenko. Scientific Data 2018).
-SourceDatasets cites doi:10.6084/m9.figshare.6818792.v1 (representative article; all 50 articles in the
+SourceDatasets cites doi:10.6084/m9.figshare.6818792.v1 (representative article; all 75 experiments in the
 collection are uniformly CC0 per figshare article API).
 License: CC0 (Creative Commons Zero / Public Domain Dedication).
 
@@ -64,3 +64,7 @@ Participants provided written informed consent. All participant identities were 
   was not converted; it contains acquisition code, not EEG recordings.
 - 8 Excel (.xlsx) files in the upstream EMG-companion Zenodo record (not part of this figshare
   collection) are not included.
+
+## Collection Scope and Recording Mapping
+
+The versioned Figshare collection (`10.6084/m9.figshare.c.3917698.v1`) lists 75 experiments; this staged BIDS release includes 49 recordings from 12 participants (196 recording files), excluding experiments without compatible raw EEG data.

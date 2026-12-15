@@ -1,3 +1,6 @@
+1.0.1 2026-12-15
+  - Addressed NEMAR Admin review feedback.
+
 1.0.0 2026-12-15
   - Initial BIDS conversion from figshare collection 3917698 (Kaya et al. 2018, doi:10.1038/sdata.2018.211).
   - Converted MATLAB v5 (.mat) recordings to BrainVision format.
