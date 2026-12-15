@@ -1,0 +1,5 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion from figshare collection 3917698 (Kaya et al. 2018, doi:10.1038/sdata.2018.211).
+  - Converted MATLAB v5 (.mat) recordings to BrainVision format.
+  - 21 EEG channels retained; 1 unnamed column excluded (documented in README).
+  - Events extracted from upstream marker array.

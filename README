@@ -1,0 +1,66 @@
+# A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces
+
+Converted from figshare collection https://figshare.com/collections/A_large_electroencephalographic_motor_imagery_dataset_for_electroencephalographic_brain_computer_interfaces/3917698/1 (version 1, accessed 2026-12-15).
+Source paper: doi:10.1038/sdata.2018.211 (Kaya, Binli, Ozbay, Yanar, Mishchenko. Scientific Data 2018).
+SourceDatasets cites doi:10.6084/m9.figshare.6818792.v1 (representative article; all 50 articles in the
+collection are uniformly CC0 per figshare article API).
+License: CC0 (Creative Commons Zero / Public Domain Dedication).
+
+## Scope
+
+This dataset contains EEG brain-computer interface (BCI) recordings from 12 participants
+across four motor imagery paradigms (CLA, 5F, HaLT, NoMT). 49 recording files were
+converted from MATLAB v5 (.mat) format. Total measured recording time: 46.96 h.
+
+The upstream figshare collection (version 1) states 13 participants and 75 experiments.
+This conversion found 12 distinct participant identifiers (sub-A, sub-B, sub-C, sub-E, sub-F, sub-G, sub-H, sub-I, sub-J, sub-K, sub-L, sub-M)
+across 49 recordings. No sub-D data was present in the upstream collection (v1).
+
+## Modality and format
+
+EEG, 21 channels (10-20 layout: Fp1, Fp2, F3, F4, C3, C4, P3, P4, O1, O2, A1, A2, F7, F8,
+T3, T4, T5, T6, Fz, Cz, Pz), 200 Hz, units µV (binsuV == 1 as documented in the upstream
+MATLAB struct). The original data matrices contain a 22nd unnamed column not assigned a channel
+name upstream; it was excluded from this conversion and is not present in the BIDS tree.
+A1 and A2 are auricular (earlobe) reference electrodes.
+
+## Paradigms and event codes
+
+Events are encoded in the trial_type column of *_events.tsv files:
+
+**CLA** (3-class motor imagery, task-cla):
+- left-hand: Left-hand motor imagery
+- right-hand: Right-hand motor imagery
+- feet: Feet motor imagery
+
+**5F** (5-finger motor imagery, task-5f):
+- thumb, index, middle, ring, little: Respective finger motor imagery
+
+**HaLT** (6-state motor imagery, task-halt):
+- left-hand, right-hand, hand, leg, tongue: Respective imagery classes
+
+**NoMT** (no-movement task / resting state, task-nomt):
+- no-motor: No motor task baseline
+
+Event codes are taken from the upstream marker array (0 = background/rest between trials).
+
+## Sessions
+
+Each recording session is identified by its recording date (YYMMDD format in ses- label).
+
+## Ethics
+
+From the source paper (doi:10.1038/sdata.2018.211, Methods section):
+"All experiments were approved by the Ethics Committees of Toros University and Mersin University
+in the city of Mersin, Turkey."
+Participants provided written informed consent. All participant identities were anonymized.
+
+## Conversion notes
+
+- Source: https://springernature.figshare.com/articles/dataset/Experiment_CLA-SubjectJ-170504-3St-LRHand-Inter/6818792/1
+- Converter: MNE-Python 1.13.2 + mne-bids 0.20.0
+- Format: BrainVision (.vhdr/.vmrk/.eeg)
+- The MATLAB scripts article (figshare article 5579680, "Data acquisition Matlab scripts")
+  was not converted; it contains acquisition code, not EEG recordings.
+- 8 Excel (.xlsx) files in the upstream EMG-companion Zenodo record (not part of this figshare
+  collection) are not included.
