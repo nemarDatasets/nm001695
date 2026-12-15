@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces",
+  "description": "A motor imagery EEG dataset for brain-computer interface research, containing 21-channel recordings at 200 Hz from 12 participants. It covers four paradigms: 3-class (CLA), 5-finger (5F), 6-state (HaLT) and no-movement (NoMT) motor imagery. The data were converted to BIDS in BrainVision format from the original figshare collection associated with the Scientific Data paper.",
+  "methods_description": "EEG was recorded from 21 electrodes in the 10-20 layout, with A1 and A2 earlobe references, at 200 Hz. Participants performed motor imagery tasks, and event markers were taken from the upstream marker arrays. The original MATLAB v5 files were converted to BrainVision format using MNE-Python and mne-bids.",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Murat Kaya": {},
     "Mustafa Kemal Binli": {},
@@ -8,6 +13,28 @@
     "Hilmi Yanar": {},
     "Yuriy Mishchenko": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "finger movement imagery"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.6818792.v1",
@@ -28,16 +55,18 @@
       "identifier": "https://nemar.org/dataset/nm001695",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.3917698.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces",
-  "license": "CC0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "5.55 GB (49 files)"
   ],
@@ -46,31 +75,8 @@
     ".json",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A large EEG dataset for motor imagery brain-computer interfaces, with recordings from 12 participants across four paradigms: three-class (left hand, right hand, feet), five-finger, six-state (HaLT), and a no-movement baseline. Data comprise 49 recordings (about 47 hours) of 21-channel 10-20 EEG sampled at 200 Hz, converted to BIDS in BrainVision format from the original MATLAB files.",
-  "methods_description": "EEG was recorded with 21 electrodes in a 10-20 layout at 200 Hz, with A1 and A2 earlobe reference electrodes. Participants performed cued motor imagery tasks (CLA, 5F, HaLT, NoMT), and event markers were stored in the trial_type column of the events files. Original MATLAB v5 files were converted to BrainVision format with MNE-Python and mne-bids.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "finger movement imagery"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "2f17d86b48496210b336834ad10d4f168aa6be9ffeff4bfe9f6ad74a7610d22c"
+  "source_hash": "64889bcc6711884a6990bf4312523c7204563d9a45cc9d72318884eb52c80527"
 }
