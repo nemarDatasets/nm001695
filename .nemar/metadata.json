@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces",
-  "description": "A motor imagery EEG dataset for brain-computer interface research, containing 21-channel recordings at 200 Hz from 12 participants. It covers four paradigms: 3-class (CLA), 5-finger (5F), 6-state (HaLT) and no-movement (NoMT) motor imagery. The data were converted to BIDS in BrainVision format from the original figshare collection associated with the Scientific Data paper.",
-  "methods_description": "EEG was recorded from 21 electrodes in the 10-20 layout, with A1 and A2 earlobe references, at 200 Hz. Participants performed motor imagery tasks, and event markers were taken from the upstream marker arrays. The original MATLAB v5 files were converted to BrainVision format using MNE-Python and mne-bids.",
+  "description": "A BIDS-formatted subset of a large EEG motor imagery dataset for brain-computer interface research, comprising 49 recordings (about 47 hours) from 12 participants. The recordings cover four paradigms: 5-finger motor imagery (5F), hand/leg/tongue six-state motor imagery (HaLT), a no-motor visual-cue baseline (NoMT), and classical left/right-hand motor imagery (CLA). The data were converted from the versioned Figshare collection accompanying the Scientific Data publication.",
+  "methods_description": "EEG was recorded at 200 Hz, or at 1000 Hz in the high-frequency 5F sessions, across multiple sessions per participant. Original MATLAB (.mat) files were converted to BrainVision format using MNE-Python and mne-bids.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -33,14 +33,12 @@
     },
     {
       "term": "finger movement imagery"
+    },
+    {
+      "term": "BCI"
     }
   ],
   "related_identifiers": [
-    {
-      "identifier": "10.6084/m9.figshare.6818792.v1",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
     {
       "identifier": "10.1038/sdata.2018.211",
       "identifier_type": "DOI",
@@ -78,5 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "64889bcc6711884a6990bf4312523c7204563d9a45cc9d72318884eb52c80527"
+  "source_hash": "43fea9a5eae3719329fa796c47d62d03a754aebc74fce9009904d9e77049df8d"
 }
