@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces",
-  "description": "A BIDS-formatted subset of a large EEG motor imagery dataset for brain-computer interface research, comprising 49 recordings (about 47 hours) from 12 participants. The recordings cover four paradigms: 5-finger motor imagery (5F), hand/leg/tongue six-state motor imagery (HaLT), a no-motor visual-cue baseline (NoMT), and classical left/right-hand motor imagery (CLA). The data were converted from the versioned Figshare collection accompanying the Scientific Data publication.",
-  "methods_description": "EEG was recorded at 200 Hz, or at 1000 Hz in the high-frequency 5F sessions, across multiple sessions per participant. Original MATLAB (.mat) files were converted to BrainVision format using MNE-Python and mne-bids.",
+  "description": "A BIDS conversion of a subset of a large motor imagery EEG collection for brain-computer interface research. It comprises 49 recordings (about 47 hours) from 12 participants across four paradigms: 5-finger motor imagery (5F), hand/leg/tongue six-state motor imagery (HaLT), a no-motor visual-cue baseline (NoMT), and classical left/right-hand motor imagery (CLA). Recordings were sampled at 200 Hz or 1000 Hz and converted from MATLAB files to BrainVision format.",
+  "methods_description": "EEG was recorded during motor imagery paradigms (5F, HaLT, NoMT, CLA) at 200 Hz, or 1000 Hz for high-frequency 5F sessions. The original MATLAB v5 (.mat) files were converted to BrainVision format using MNE-Python and mne-bids.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "finger movement imagery"
+      "term": "five-finger motor imagery"
     },
     {
-      "term": "BCI"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -70,11 +70,13 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "43fea9a5eae3719329fa796c47d62d03a754aebc74fce9009904d9e77049df8d"
+  "source_hash": "6015d62d1fef0e679667c546a3abe78da6d5651881f20acb5bd4808e68e97771"
 }
